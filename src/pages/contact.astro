@@ -28,7 +28,7 @@ const preselected = Astro.url.searchParams.get('service') || '';
       <section id="company-details">
         <h2>Company details</h2>
         <p>HeyDock is a trading name of {site.operatorName}. Company number {site.companyNumber}. Registered office: {site.registeredOffice}. Registration jurisdiction: {site.registrationJurisdiction}.{site.vatNumber ? ` VAT number ${site.vatNumber}.` : ""}</p>
-        <p>These details are also used for privacy, complaints and accessibility contact via {site.contactEmail}.</p>
+        <p>For privacy enquiries, complaints or accessibility support, please contact <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
       </section>
     </aside>
   </div></section>
