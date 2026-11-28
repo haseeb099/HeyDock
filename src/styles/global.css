@@ -123,17 +123,12 @@ h3 { font-size: 1.2rem; }
 .mark {
   width: 34px;
   height: 34px;
+  flex-shrink: 0;
+  display: block;
   border-radius: 9px;
-  background: var(--gold);
-  color: var(--navy);
-  display: grid;
-  place-items: center;
-  font-family: "Space Grotesk", sans-serif;
-  font-weight: 700;
-  font-size: 1.05rem;
 }
 .logo-word { color: #fff; margin: 0; font-size: 1.2rem; font-weight: 600; }
-.logo-tag { display: block; color: #b9c4cc; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 1px; }
+.logo-tag { display: block; color: #b9c4cc; font-size: 0.68rem; letter-spacing: 0; margin-top: 1px; }
 
 .nav-toggle {
   display: none;
