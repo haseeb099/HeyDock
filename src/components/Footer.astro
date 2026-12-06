@@ -9,6 +9,16 @@ import { site } from '../data/site';
         <p>On-site IT support, managed services, staffing, cloud, cybersecurity and software for UK businesses and MSPs.</p>
         <p><a href={site.contactPhoneHref}>{site.contactPhone}</a><br />
         <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>
+        <a class="whatmsp-profile-badge" href="https://whatmsp.co.uk/msp/heydock">
+          <img
+            src="https://whatmsp.co.uk/embed/heydock.svg?v=3&amp;style=crest"
+            alt="View HeyDock on WhatMSP, the UK IT provider directory"
+            width="240"
+            height="264"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
       </div>
       <div>
         <h3>Services</h3>
@@ -55,3 +65,23 @@ import { site } from '../data/site';
     </div>
   </div>
 </footer>
+
+<style>
+  .whatmsp-profile-badge {
+    display: block;
+    width: 136px;
+    max-width: 100%;
+    margin-top: 1rem;
+  }
+
+  .whatmsp-profile-badge img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .whatmsp-profile-badge:focus-visible {
+    outline: 3px solid #d3aa63;
+    outline-offset: 4px;
+  }
+</style>
